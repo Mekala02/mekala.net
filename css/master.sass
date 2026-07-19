@@ -1,7 +1,3 @@
-@import url('https://fonts.googleapis.com/css2?family=Fuzzy+Bubbles:wght@400;700&family=Lexend:wght@100;200;300;400;500&display=swap')
-@import url('https://fonts.googleapis.com/css2?family=Permanent+Marker&display=swap')
-@import url('https://fonts.googleapis.com/css2?family=Righteous&display=swap')
-
 $mobile_portrain_w: 420px
 $mobile_landscape_w: 800px
 $tablet_w: 1199px
@@ -67,6 +63,7 @@ a
             @media (min-width: $pc_w)
                 font-size: 400%
         .me
+            font-family: 'Righteous', cursive
             margin-left: 40px
             margin-right: 40px
             font-size: 120%
@@ -148,14 +145,15 @@ a
 #about_container
     padding-bottom: 0px
 
-.content_area 
+.content_area
+    position: relative
     display: flex
     justify-content: space-between
     flex: auto
     min-height: 100%
     min-width: 70%
     background: #2e2e2efc
-    padding: 40
+    padding: 40px
     overflow: hidden
     @media (max-width: $mobile_landscape_w)
         flex-direction: column
@@ -168,7 +166,6 @@ a
         border-radius: 30px
         font-size: 120%
     @media (min-width: $pc_w)
-        flex: wrap
         max-width: 1800px
         border-radius: 30px
         font-size: 120%
@@ -177,7 +174,7 @@ a
     .project_text
         @media (min-width: $mobile_landscape_w)
             max-width: 50%
-    #printer_text
+    .narrow_text
         @media (min-width: $mobile_landscape_w)
             max-width: 40%
     .content_text, .project_text
@@ -189,7 +186,7 @@ a
         p
             padding-left: 0px
         h3
-            margin-top: 30
+            margin-top: 30px
             margin-bottom: 20px
         a
             font-size: 20px
@@ -218,13 +215,12 @@ a
                 padding: 0
     .project_image_container
         position: relative
-        display: flex
-        flex-direction: column
+        display: grid
         min-height: 100%
-        max-width: min(50%, 650px)
-        max-height: 90vh
+        width: min(50%, 650px)
+        flex-shrink: 0
         align-items: center
-        justify-content: center
+        justify-items: center
         @media (max-width: $mobile_portrain_w)
             max-width: none
             width: 100%
@@ -234,13 +230,16 @@ a
             width: 70%
             max-height: 80%
         .project_image
-            display: none
-            max-width: 100%
-            max-height: 100%
+            grid-area: 1/1
+            visibility: hidden
+            width: 100%
+            height: auto
+            max-height: 85vh
+            object-fit: contain
             padding: 30px
-            margin-bottom: 30px 
-        .default_image
-            display: inline-block
+            margin-bottom: 30px
+        .project_image.active
+            visibility: visible
         .slider-nav
             position: absolute
             display: flex
@@ -248,14 +247,18 @@ a
             top: auto
             bottom: 20px
             z-index: 1
-        .slider-nav a
+        .slider-nav button
             position: relative
             width: 0.75rem
             height: 0.75rem
+            padding: 0
+            border: none
             border-radius: 50%
             background-color: #fff
             opacity: 0.5
             transition: opacity ease 250ms
+            &.active
+                opacity: 1
             &:after
                 position: absolute
                 content: ''
@@ -269,6 +272,10 @@ a
                 transition: all 200ms
                 transform: scale(1.25)
                 cursor: pointer
+            &:focus-visible
+                outline: 2px solid #fff
+                outline-offset: 3px
+                opacity: 1
 
 .skilmark
     font-weight: 700
@@ -306,32 +313,29 @@ footer
     .social
         display: flex
         padding: 0
+        list-style: none
         justify-content: center
         align-items: center
-        .logo
-            color: white
-            font-size: 200%
-            text-align: center
-            padding-bottom: 0
-        .fa
-            padding: 10px
-            font-size: 25px
+        .icon
+            display: flex
+            align-items: center
+            justify-content: center
             width: 45px
-            text-align: center
-            text-decoration: none
-            margin:10px
+            height: 45px
+            margin: 10px
             border-radius: 18px
             &:hover
                 opacity: 0.7
-        .fa-google
+            svg
+                width: 25px
+                height: 25px
+                fill: white
+        .mail
             background: #dd4b39
-            color: white
-        .fa-github
+        .github
             background: black
-            color: white 
-        .fa-linkedin
+        .linkedin
             background: #007bb5
-            color: white
     .designedby
         text-align: center
         padding-bottom: 50px

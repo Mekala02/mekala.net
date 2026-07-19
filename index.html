@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="tr">
+<html lang="en">
     <head>
         <!-- Google tag (gtag.js) -->
         <script async src="https://www.googletagmanager.com/gtag/js?id=G-1LZDTQ404P"></script>
@@ -13,16 +13,37 @@
         <title>Mekala</title>
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
-        <meta name="description" content="My personal website">
-        <link rel="stylesheet" href="css/master.css?v=2.0.2">
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+        <meta name="description" content="Mehmet Eren Kala — Mechatronics Engineer interested in Robotics and Artificial Intelligence">
+        <meta property="og:title" content="Mekala">
+        <meta property="og:description" content="Mehmet Eren Kala — Mechatronics Engineer interested in Robotics and Artificial Intelligence">
+        <meta property="og:type" content="website">
+        <meta property="og:url" content="https://www.mekala.net/">
+        <link rel="canonical" href="https://www.mekala.net/">
+        <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "Person",
+            "name": "Mehmet Eren Kala",
+            "alternateName": "Mekala",
+            "url": "https://www.mekala.net/",
+            "email": "mailto:ernkla@gmail.com",
+            "jobTitle": "Mechatronics Engineer",
+            "knowsAbout": ["Robotics", "Artificial Intelligence", "Machine Learning", "Autonomous Vehicles", "3D Printing"],
+            "sameAs": [
+                "https://github.com/Mekala02",
+                "https://www.linkedin.com/in/me-kala"
+            ]
+        }
+        </script>
+        <link rel="stylesheet" href="fonts/fonts.css?v=2.3.0">
+        <link rel="stylesheet" href="css/master.css?v=2.3.0">
     </head>
 
     <body>
         <section id="main">
             <div class="maintext">
-                <h1 class="name" style="font-family: 'Permanent Marker', cursive;">Mehmet Eren Kala</h1>
-                <h2 class="me" style="font-family: 'Righteous', cursive;">I'm a Mechatronics Engineering student who has inherent interest in Robotics and Artificial Intelligence</h2>
+                <h1 class="name">Mehmet Eren Kala</h1>
+                <h2 class="me">I'm a Mechatronics Engineer who has inherent interest in Robotics and Artificial Intelligence</h2>
             </div>
             <div id="scroll_for_about" class="scroll_down_arrow">
                 <p>About Me</p>
@@ -34,11 +55,11 @@
             <section class="content_area" id="about">
                 <div class="content_text">
                     <h2>About Me</h2>
-                    <p>Reliable and hardworking student. Always seeking for new skills and self-development.</p>
+                    <p>Reliable and hardworking engineer. Always seeking for new skills and self-development.</p>
                     <h3>2017-2021</h3>
                     <ul>
-                        <li>Learned and gained experience in <span class="skilmark apps" id="solidworks">Solidworks</span>, <bolt class="skilmark apps" id="fusion">Fusion 360</bolt>,
-                            <bolt class="skilmark languages" id="c">C</bolt> and <bolt class="skilmark languages" id="python">Python</bolt>
+                        <li>Learned and gained experience in <span class="skilmark apps">Solidworks</span>, <span class="skilmark apps">Fusion 360</span>,
+                            <span class="skilmark languages">C</span> and <span class="skilmark languages">Python</span>
                         </li>
                         <li>Managed a science and technology committee in school.</li>
                         <li>Administrated a robotic club and voluntarily taught CAD programs.</li>
@@ -49,25 +70,21 @@
                     <ul>
                         <li>Studying mechatronics engineering at university.</li>
                         <li>
-                            Learned <bolt class="skilmark languages" id="javascript">JavaScript</bolt>, <bolt class="skilmark languages" id="html">HTML</bolt>,
-                            <bolt class="skilmark languages" id="css">CSS</bolt>.
+                            Learned <span class="skilmark languages">JavaScript</span>, <span class="skilmark languages">HTML</span>,
+                            <span class="skilmark languages">CSS</span>.
                         </li>
                         <li>
                             Started to improve myself in the field of machine learning.
-                            Check out <a href="https://www.linkedin.com/in/me-kala" target="_blank"> <i>Licenses & Certifications</i></a>.
+                            Check out <a href="https://www.linkedin.com/in/me-kala" target="_blank" rel="noopener"> <i>Licenses &amp; Certifications</i></a>.
                         </li>
                         <li>
                             Learned and gained experience in
-                            <bolt class="skilmark libraries" id="pytorch">PyTorch</bolt>, <bolt class="skilmark libraries" id="tensorflow">Tensorflow</bolt>, 
-                            <bolt class="skilmark libraries" id="docker">Docker</bolt>, <bolt class="skilmark libraries" id="flask">Flask</bolt> and 
-                            <bolt class="skilmark libraries" id="ros">ROS</bolt>.
+                            <span class="skilmark libraries">PyTorch</span>, <span class="skilmark libraries">Tensorflow</span>,
+                            <span class="skilmark libraries">Docker</span>, <span class="skilmark libraries">Flask</span> and
+                            <span class="skilmark libraries">ROS</span>.
                         </li>
                         <li>Currently working on self-driving car project.</li>
                     </ul>
-                    <!-- <h3>Future objectives</h3>
-                    <ul>
-                        <li>Developing a fully automatic CAD design software.</li>
-                    </ul> -->
                 </div>
             </section>
             <div class="scroll_down_arrow" id="scroll_for_projects">
@@ -78,12 +95,12 @@
 
         <section id="projects">
             <div class="page_container even_container" id="car_container">
-                <section class="content_area" id="car_area">
+                <section class="content_area">
                     <div class="content_text project_text">
                         <div class="project_title">
-                            <u><h2>Self Driving Platform</h2></u>
+                            <h2><u>Self Driving Platform</u></h2>
                             <b><i>Low-cost autonomous driving platform</i></b>
-                            <b class="date"><i>2022 – Present</i></b>
+                            <b class="date"><i>2022 &ndash; Present</i></b>
                         </div>
                         <div class="project_description">
                             <p>
@@ -92,28 +109,26 @@
                                 In an effort to lower costs, tried to use the least amount of sensors possible and focused more on software development.
                                 This platform allows for a cost-effective way to learn autonomous driving technology
                                 The project is fully open sourced.
-                                For more info check out the <a href="https://github.com/Mekala02/e2e-driver" target="_blank"> <i>Project Page.</i></a>
+                                For more info check out the <a href="https://github.com/Mekala02/e2e-driver" target="_blank" rel="noopener"> <i>Project Page.</i></a>
                             </p>
                         </div>
                     </div>
-
-                    <div id="image_container_0" class="project_image_container">
-                        <img id="p0" src="images/p0i0.png" class="project_image default_image">
-                        <div class="slider-nav">
-                            <a id="p0b0"></a>
-                            <a id="p0b1"></a>
-                        </div>
+                    <div class="project_image_container">
+                        <img src="images/p0i0.webp" srcset="images/p0i0_480.webp 480w, images/p0i0.webp 706w" sizes="(max-width: 800px) 90vw, 620px"
+                            width="706" height="530" loading="lazy" alt="Self driving platform car" class="project_image active">
+                        <img src="images/p0i1.webp" srcset="images/p0i1_480.webp 480w, images/p0i1.webp 703w" sizes="(max-width: 800px) 90vw, 620px"
+                            width="703" height="497" loading="lazy" alt="Self driving platform car" class="project_image">
                     </div>
                 </section>
             </div>
 
             <div class="page_container odd_container" id="printer_container">
-                <section class="content_area" id="printer_area">
-                    <div id="printer_text" class="content_text project_text">
+                <section class="content_area">
+                    <div class="content_text project_text narrow_text">
                         <div class="project_title">
-                            <u><h2>Delta 3D Printer</h2></u>
+                            <h2><u>Delta 3D Printer</u></h2>
                             <b><i>Fast and reliable fdm printer</i></b>
-                            <b class="date"><i>2018 – 2021</i></b>
+                            <b class="date"><i>2018 &ndash; 2021</i></b>
                         </div>
                         <div class="project_description">
                             <p>
@@ -127,21 +142,20 @@
                             </p>
                         </div>
                     </div>
-                    <div id="image_container_1" class="project_image_container">
-                        <img id="p1" src="images/p1i0.png" class="project_image default_image">
-                        <div class="slider-nav">
-                            <a id="p1b0"></a>
-                            <a id="p1b1"></a>
-                        </div>
+                    <div class="project_image_container">
+                        <img src="images/p1i0.webp" srcset="images/p1i0_480.webp 480w, images/p1i0.webp 552w" sizes="(max-width: 800px) 90vw, 620px"
+                            width="552" height="969" loading="lazy" alt="Delta 3D printer" class="project_image active">
+                        <img src="images/p1i1.webp" srcset="images/p1i1_480.webp 480w, images/p1i1.webp 569w" sizes="(max-width: 800px) 90vw, 620px"
+                            width="569" height="876" loading="lazy" alt="Delta 3D printer" class="project_image">
                     </div>
                 </section>
             </div>
 
             <div class="page_container even_container" id="drone_container">
-                <section class="content_area" id="drone_area">
+                <section class="content_area">
                     <div class="content_text project_text">
                         <div class="project_title">
-                            <u><h2>Drone chassis (Generative Design)</h2></u>
+                            <h2><u>Drone chassis (Generative Design)</u></h2>
                             <b><i>Light weight and sturdy drone frame</i></b>
                             <b class="date"><i>2020</i></b>
                         </div>
@@ -151,28 +165,22 @@
                                 Despite its light weight, the frame is strong and easy to print.
                                 It also includes motor and motor wire protection, and can be modified to accommodate specific flight controllers,
                                 batteries, and FPV equipment.
-                                For more info check out the <a href="https://www.thingiverse.com/thing:4627037" target="_blank"> <i>Project Page.</i></a>
+                                For more info check out the <a href="https://www.thingiverse.com/thing:4627037" target="_blank" rel="noopener"> <i>Project Page.</i></a>
                             </p>
                         </div>
                     </div>
-                    <div id="image_container_2" class="project_image_container drone_image">
-                        <img id="p2" src="images/p2i0.png" class="project_image default_image">
-                        <div class="slider-nav">
-                            <a id="p2b0"></a>
-                            <a id="p2b1"></a>
-                            <a id="p2b2"></a>
-                            <a id="p2b3"></a>
-                            <a id="p2b4"></a>
-                        </div>
+                    <div class="project_image_container">
+                        <img src="images/p2i0.webp" srcset="images/p2i0_480.webp 480w, images/p2i0.webp 1400w" sizes="(max-width: 800px) 90vw, 620px"
+                            width="1400" height="845" loading="lazy" alt="Generative-design drone chassis" class="project_image active">
                     </div>
                 </section>
             </div>
 
             <div class="page_container odd_container" id="ffb_container">
-                <section class="content_area" id="ffb_area">
+                <section class="content_area">
                     <div class="content_text project_text">
                         <div class="project_title">
-                            <u><h2>FFB Wheel</h2></u>
+                            <h2><u>FFB Wheel</u></h2>
                             <b><i>Force Feedback Sim Racing Wheel</i></b>
                             <b class="date"><i>2020</i></b>
                         </div>
@@ -185,25 +193,24 @@
                             </p>
                         </div>
                     </div>
-                    <div id="image_container_3" class="project_image_container">
-                        <img id="p3" src="images/p3i0.png" class="project_image default_image">
-                        <div class="slider-nav">
-                            <a id="p3b0"></a>
-                            <a id="p3b1"></a>
-                            <a id="p3b2"></a>
-                        </div>
+                    <div class="project_image_container">
+                        <img src="images/p3i0.webp" srcset="images/p3i0_480.webp 480w, images/p3i0.webp 729w" sizes="(max-width: 800px) 90vw, 620px"
+                            width="729" height="511" loading="lazy" alt="Force feedback sim racing wheel" class="project_image active">
+                        <img src="images/p3i1.webp" srcset="images/p3i1_480.webp 480w, images/p3i1.webp 653w" sizes="(max-width: 800px) 90vw, 620px"
+                            width="653" height="541" loading="lazy" alt="Force feedback sim racing wheel" class="project_image">
+                        <img src="images/p3i2.webp" srcset="images/p3i2_480.webp 480w, images/p3i2.webp 703w" sizes="(max-width: 800px) 90vw, 620px"
+                            width="703" height="458" loading="lazy" alt="Force feedback sim racing wheel" class="project_image">
                     </div>
                 </section>
             </div>
 
             <div class="page_container even_container" id="fetih_container">
-                <section class="content_area" id="fetih_area">
+                <section class="content_area">
                     <div class="content_text project_text">
                         <div class="project_title">
-                            <u><h2>Autonomous Boat</h2></u>
+                            <h2><u>Autonomous Boat</u></h2>
                             <b><i>Unmanned Surface Vehicle</i></b>
                             <b class="date"><i>2019</i></b>
-                            <!-- <b class="date"><i>2019</i></b> -->
                         </div>
                         <div class="project_description">
                             <p>
@@ -216,21 +223,20 @@
                             </p>
                         </div>
                     </div>
-                    <div id="image_container_4" class="project_image_container">
-                        <img id="p4" src="images/p4i0.png" class="project_image default_image">
-                        <div class="slider-nav">
-                            <a id="p4b0"></a>
-                            <a id="p4b1"></a>
-                        </div>
+                    <div class="project_image_container">
+                        <img src="images/p4i0.webp" srcset="images/p4i0_480.webp 480w, images/p4i0.webp 936w" sizes="(max-width: 800px) 90vw, 620px"
+                            width="936" height="617" loading="lazy" alt="Autonomous boat" class="project_image active">
+                        <img src="images/p4i1.webp"
+                            width="371" height="360" loading="lazy" alt="Autonomous boat" class="project_image">
                     </div>
                 </section>
             </div>
 
             <div class="page_container odd_container" id="yt_container">
-                <section class="content_area" id="yt_area">
+                <section class="content_area">
                     <div class="content_text project_text">
                         <div class="project_title">
-                            <u><h2>Robot Car</h2></u>
+                            <h2><u>Robot Car</u></h2>
                             <b><i>Autonomous car</i></b>
                             <b class="date"><i>2017</i></b>
                         </div>
@@ -242,28 +248,29 @@
                             </p>
                         </div>
                     </div>
-                    <div id="image_container_5" class="project_image_container">
-                        <img id="p5" src="images/p5i0.png" class="project_image default_image">
-                        <div class="slider-nav">
-                            <a id="p5b0"></a>
-                            <a id="p5b1"></a>
-                            <a id="p5b2"></a>
-                        </div>
+                    <div class="project_image_container">
+                        <img src="images/p5i0.webp" srcset="images/p5i0_480.webp 480w, images/p5i0.webp 578w" sizes="(max-width: 800px) 90vw, 620px"
+                            width="578" height="357" loading="lazy" alt="Robot car" class="project_image active">
                     </div>
                 </section>
             </div>
         </section>
 
         <footer>
-            <ul style="list-style-type: none;" class="social">
-                <li class="logo"><h2 style="margin:0;"></h2></li>
-                <li> <a href="mailto:ernkla@gmail.com"> <i class="fa fa-google"></i></a></li>
-                <li> <a href="https://github.com/Mekala02" target="_blank"> <i class="fa fa-github"></i></a></li>
-                <li> <a href="https://www.linkedin.com/in/me-kala" target="_blank"> <i class="fa fa-linkedin"></i></a></li>
+            <ul class="social">
+                <li> <a href="mailto:ernkla@gmail.com" class="icon mail" aria-label="Email">
+                    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
+                </a></li>
+                <li> <a href="https://github.com/Mekala02" target="_blank" rel="noopener" class="icon github" aria-label="GitHub">
+                    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+                </a></li>
+                <li> <a href="https://www.linkedin.com/in/me-kala" target="_blank" rel="noopener" class="icon linkedin" aria-label="LinkedIn">
+                    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"/></svg>
+                </a></li>
             </ul>
             <h4 class="designedby">Designed by Mekala</h4>
         </footer>
 
+        <script src="JavaScript/main.js?v=2.3.0"></script>
     </body>
-    <script type="text/javascript" src="JavaScript/main.js"></script>
 </html>
