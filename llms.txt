@@ -1,0 +1,25 @@
+# Mehmet Eren Kala
+
+> Mechatronics engineer building intelligent robots.
+
+Mehmet Eren Kala is a mechatronics engineer who designs and builds robots across mechanics, electronics, software and AI. Founder of GDM Robotics, a robotics company focused on autonomy and collective intelligence. Previously an undergraduate researcher at Istanbul Technical University (ITU), working on connected and autonomous transportation in the TÜBİTAK-QNRF Joint Funding Program. Graduated in Mechatronics Engineering from Bahçeşehir University in 3.5 years instead of 4, with Honors. Won 1st Place in the Teknofest Robotaxi competition in 2018.
+
+- [Website](https://www.mekala.net/): experience, education, awards and projects
+- [LinkedIn](https://www.linkedin.com/in/me-kala): professional profile
+- [GitHub](https://github.com/Mekala02): open-source code
+
+## Experience
+
+- [GDM Robotics](https://gdmrobotics.com) - Founder & Engineer (Jan 2026 - Present). Robotics company focused on autonomy and collective intelligence: robots that understand objectives, make decisions, and execute missions collaboratively without human intervention.
+- [Istanbul Technical University (ITU)](https://www.itu.edu.tr) - Undergraduate Researcher, E-Mobility & Autonomous Vehicles Lab, TÜBİTAK-QNRF Joint Funding Program (Jul 2023 - Sep 2024). Connected and Autonomous Transportation (CAT) technologies for efficient, safe and sustainable urban mobility, with partners including Metro Istanbul, ADASTEC and ENTES.
+- Fevz-i Asım Robotics Team - Team Leader (Jan 2017 - Aug 2019). Led the team, developed robotics systems, won awards in robotics competitions.
+- Marmara HS Robotics Club - President (Dec 2016 - Jul 2021). Ran the club and taught CAD voluntarily.
+
+## Education
+
+- [Bahçeşehir University](https://bau.edu.tr) - B.Sc. Mechatronics Engineering (Oct 2021 - Feb 2026). Completed the 4-year program in 3.5 years, graduated with Honors.
+
+## Awards
+
+- [Teknofest Robotaxi](https://teknofest.org/en/competitions/competition/29) - 1st Place (2018)
+- [MoNE Robot Competition](https://robot.meb.gov.tr/yukleme/formlar/Dereceler2019.pdf), Humanoid Robots - 2nd, 3rd and 5th Place (2019)
